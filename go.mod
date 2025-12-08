@@ -8,7 +8,7 @@ require (
 	github.com/anacrolix/log v0.17.0
 	github.com/anacrolix/missinggo/v2 v2.10.0
 	github.com/anacrolix/multiless v0.4.0 // indirect
-	github.com/anacrolix/torrent v1.59.1
+	github.com/anacrolix/torrent v1.60.0
 	github.com/billziss-gh/cgofuse v1.5.0
 	github.com/bodgit/sevenzip v1.6.1
 	github.com/cpuguy83/go-md2man/v2 v2.0.7 // indirect
